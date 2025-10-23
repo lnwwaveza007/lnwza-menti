@@ -1,21 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Noto_Sans_Thai } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const notoSansThai = Noto_Sans_Thai({
+  variable: "--font-noto-thai",
+  subsets: ["thai", "latin"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Cool Answer Page",
-  description: "Page that use for answer the question :3",
+  title: "หน้าตอบคำถาม",
+  description: "หน้าสำหรับตอบคำถาม :3",
 };
 
 export default function RootLayout({
@@ -24,13 +20,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-        <header className="w-full border-b border-black/[.08] dark:border-white/[.145] bg-white/60 dark:bg-black/40 backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-black/40">
+    <html lang="th">
+      <body className={`${notoSansThai.variable} antialiased font-sans`}>
+        <header className="w-full border-b border-black/8 dark:border-white/[.145] bg-white/60 dark:bg-black/40 backdrop-blur supports-backdrop-filter:bg-white/60 dark:supports-backdrop-filter:bg-black/40">
           <div className="mx-auto max-w-4xl px-5 py-4 flex items-center justify-between">
-            <h1 className="text-lg font-semibold">YDP - Cool Answer Page</h1>
+            <h1 className="text-lg font-semibold">หน้าตอบคำถาม 😎</h1>
             <nav className="flex gap-4 text-sm">
-              <Link className="hover:underline" href="/">Home</Link>
+              <Link className="hover:underline" href="/">หน้าแรก</Link>
               {/* <Link className="hover:underline" href="/admin">Back Office</Link> */}
             </nav>
           </div>

@@ -51,14 +51,14 @@ export default function Home() {
   return (
     <div className="flex flex-col gap-6">
       <h2 className="text-2xl font-semibold">
-        {state?.questionHeader ?? "Loading..."}
+        {state?.questionHeader ?? "กำลังโหลด..."}
       </h2>
 
       <form onSubmit={submitAnswer} className="flex gap-2 items-center">
         <input
           value={text}
           onChange={(e) => setText(e.target.value)}
-          placeholder="Type your answer..."
+          placeholder="พิมพ์คำตอบของคุณ..."
           className="flex-1 rounded border border-black/10 dark:border-white/20 bg-transparent px-3 py-2"
         />
         <button
@@ -66,14 +66,14 @@ export default function Home() {
           disabled={submitting || !text.trim()}
           className="rounded bg-black text-white px-4 py-2 disabled:opacity-50 dark:bg-white dark:text-black"
         >
-          Submit
+          ส่ง
         </button>
       </form>
 
       <div className="mt-4">
-        <h3 className="text-lg font-medium mb-2">Everyone's answers</h3>
+        <h3 className="text-lg font-medium mb-2">คำตอบทั้งหมด</h3>
         {!state?.answers?.length ? (
-          <p className="text-sm text-zinc-500">No answers yet.</p>
+          <p className="text-sm text-zinc-500">ยังไม่มีคำตอบ</p>
         ) : (
           <div className="flex flex-wrap gap-3">
             {state.answers
