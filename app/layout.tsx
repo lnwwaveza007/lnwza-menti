@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "YDP - Cool Answer Page",
-  description: "Main page shows everyone's answers; admin can manage question & answers.",
+  title: "Cool Answer Page",
+  description: "Page that use for answer the question :3",
 };
 
 export default function RootLayout({
@@ -31,7 +31,7 @@ export default function RootLayout({
             <h1 className="text-lg font-semibold">YDP - Cool Answer Page</h1>
             <nav className="flex gap-4 text-sm">
               <Link className="hover:underline" href="/">Home</Link>
-              <Link className="hover:underline" href="/admin">Back Office</Link>
+              {/* <Link className="hover:underline" href="/admin">Back Office</Link> */}
             </nav>
           </div>
         </header>
